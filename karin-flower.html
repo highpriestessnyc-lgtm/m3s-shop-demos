@@ -267,6 +267,37 @@
         border-radius: 2px;
       }
 
+      /* ---------- 料金比較 ---------- */
+      .plan-compare { border-top: 1px solid var(--line); }
+      .plan-row {
+        display: grid; grid-template-columns: 1fr; gap: 6px;
+        padding: 26px 2px;
+        border-bottom: 1px solid var(--line);
+      }
+      .plan-row .plan-name {
+        font-family: "Shippori Mincho", serif;
+        font-size: 16px; font-weight: 600; letter-spacing: 0.08em;
+      }
+      .plan-row .plan-name .en {
+        display: block;
+        font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 400;
+        font-size: 13.5px; letter-spacing: 0.12em; color: var(--gold); margin-bottom: 2px;
+      }
+      .plan-row .plan-fig {
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 600; font-size: 27px; line-height: 1.25; white-space: nowrap;
+      }
+      .plan-row .plan-fig .yen { font-family: "Shippori Mincho", serif; font-size: 13.5px; font-weight: 500; margin-left: 2px; }
+      .plan-row .plan-fig .per { font-family: "Zen Kaku Gothic New", sans-serif; font-size: 13px; font-weight: 400; color: var(--ink-soft); margin-left: 4px; letter-spacing: 0.06em; }
+      .plan-row p { margin: 0; color: var(--ink-soft); font-size: 14.5px; line-height: 1.9; }
+      .plan-row.ours .plan-fig { color: var(--bordeaux); }
+      .plan-row.ours .plan-fig .zero { font-size: 40px; }
+      @media (min-width: 680px) {
+        .plan-row { grid-template-columns: 190px 210px 1fr; gap: 8px 28px; align-items: baseline; }
+      }
+      .plan-note { margin: 26px 0 0; color: var(--ink-soft); font-size: 14px; line-height: 1.95; max-width: 640px; }
+      .plan-note strong { color: var(--ink); font-weight: 700; }
+
       /* ---------- 注文CTA ---------- */
       .order-cta .sec-head { text-align: center; }
       .order-cta .lead { margin-left: auto; margin-right: auto; text-align: center; }
@@ -491,6 +522,32 @@
             Googleマップで場所を見る
           </a>
         </div>
+      </div>
+    </section>
+
+    <!-- 料金比較 -->
+    <section class="tint-greige">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="label">Plan</p>
+          <h2>このホームページ、制作費は0円です</h2>
+          <p class="lead">通常、店舗のホームページ制作にはまとまった初期費用がかかります。このデモページは無料で作成しました。正式版も制作費はいただかず、月々の運用費のみで始められます。</p>
+        </div>
+        <div class="plan-compare">
+          <div class="plan-row">
+            <div class="plan-name"><span class="en">General</span>一般的な店舗ホームページ</div>
+            <div class="plan-fig">10万〜30万<span class="yen">円ほど</span></div>
+            <p>制作費の目安です。公開後の保守・運用にも、月5,000円〜3万円ほどかかることが一般的です。</p>
+          </div>
+          <div class="plan-row ours">
+            <div class="plan-name"><span class="en">M3S Works</span>このプラン</div>
+            <div class="plan-fig"><span class="zero">0</span><span class="yen">円</span><span class="per">／ 月額 9,800円のみ</span></div>
+            <p>制作費は0円。月額9,800円には、サーバー代と、公開後の軽微な更新・サポートなどのアフターサービスが含まれます。</p>
+          </div>
+        </div>
+        <p class="plan-note">
+          まずはこのデモをご覧いただき、気に入っていただけたら<strong>月々の運用のみ</strong>で正式版をご用意します。詳しくは、下記のお電話またはInstagramのDMでお気軽にお問い合わせください。
+        </p>
       </div>
     </section>
 
