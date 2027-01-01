@@ -200,6 +200,26 @@
       }
       .warn p{margin:0}
 
+      /* 料金のご提案 */
+      .offer-box{
+        margin-top:18px;border:2px solid var(--shu);border-radius:var(--radius);
+        background:var(--paper);padding:20px 18px 16px;
+      }
+      .offer-box .offer-lead{font-size:16.5px;margin-bottom:16px}
+      .offer-compare{display:grid;gap:12px}
+      @media(min-width:620px){.offer-compare{grid-template-columns:1fr 1fr}}
+      .offer-col{border:1px solid var(--line);border-radius:10px;padding:16px 14px 10px;background:var(--kinari)}
+      .offer-col.ours{border:2px solid var(--shu);background:var(--paper)}
+      .offer-col .label{font-weight:900;font-size:14px;letter-spacing:.06em;margin:0 0 8px;color:var(--ink-soft)}
+      .offer-col.ours .label{color:var(--shu)}
+      .offer-price{font-family:"Shippori Mincho B1",serif;font-weight:800;line-height:1.35;margin:0 0 6px}
+      .offer-price .big{font-size:30px}
+      .offer-price .strike{text-decoration:line-through;text-decoration-thickness:2px;color:var(--ink-soft);font-size:19px}
+      .offer-col.ours .offer-price .big{color:var(--shu);font-size:38px}
+      .offer-col ul{margin:8px 0 6px;padding:0 0 0 1.1em;font-size:14.5px}
+      .offer-col ul li{margin-bottom:4px}
+      .offer-note{font-size:13.5px;color:var(--ink-soft);margin-top:12px}
+
       /* 最下部CTA */
       .final-cta{padding:38px 20px 14px;text-align:center}
       .final-cta h2{margin-bottom:8px}
@@ -367,6 +387,36 @@
         </table>
         <div class="warn">
           <p>曜日により昼営業のない日があります。最新情報はInstagramでご確認ください。</p>
+        </div>
+      </section>
+
+      <!-- 料金のご提案（店舗様向け） -->
+      <section id="offer">
+        <div class="sec-head"><span class="no">五</span><h2>店主さまへ ─ <span class="accent">制作費無料</span>のご提案</h2></div>
+        <p>このページは、料理屋 小吉さま向けに制作した提案用デモです。気に入っていただけたら、そのまま正式版として公開できます。</p>
+        <div class="offer-box">
+          <p class="offer-lead">通常、店舗のホームページ制作には<strong>10万〜30万円ほど</strong>かかることが多く、公開後の保守・運用にも<strong>月5,000円〜3万円ほど</strong>が一般的です。このプランは、制作費をいただかず、月々の運用費のみで始められます。</p>
+          <div class="offer-compare">
+            <div class="offer-col">
+              <p class="label">一般的なホームページ制作</p>
+              <p class="offer-price">制作費 <span class="big">10万〜30万円</span>ほど</p>
+              <ul>
+                <li>保守・運用：月5,000円〜3万円ほどが一般的</li>
+                <li>サーバーや更新対応は別途の場合も</li>
+              </ul>
+            </div>
+            <div class="offer-col ours">
+              <p class="label">M3S Works ─ このプラン</p>
+              <p class="offer-price">制作費 <span class="big">0円</span></p>
+              <p class="offer-price">月額 <span class="big">¥9,800</span>のみ</p>
+              <ul>
+                <li>初期費用なし</li>
+                <li>サーバー代込み</li>
+                <li>公開後の軽微な更新・サポート（アフターサービス）込み</li>
+              </ul>
+            </div>
+          </div>
+          <p class="offer-note">※相場は一般的な目安です。まずはこのデモをご覧いただき、内容や条件はお気軽にご相談ください。</p>
         </div>
       </section>
 
