@@ -253,38 +253,6 @@
   .info a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line-dark)}
   @media(max-width:600px){.info .row{grid-template-columns:1fr;padding:20px 2px}.info dt{padding-top:0}}
 
-  /* Pricing — same quiet tone */
-  .pricing{background:var(--paper-2);margin-top:170px;padding:120px 0 110px}
-  @media(max-width:700px){.pricing{margin-top:120px;padding:90px 0 80px}}
-  .price-compare{
-    max-width:840px;margin:0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;
-  }
-  .price-cell{padding:44px 36px;text-align:center;border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark)}
-  .price-cell:first-child{border-left:1px solid var(--line-dark)}
-  .price-cell.hl{border:1px solid var(--gold);background:var(--paper)}
-  .price-cell .label{font-family:var(--sans);font-size:10.5px;letter-spacing:.22em;color:var(--ink-soft);margin:0 0 20px;line-height:2}
-  .price-cell .amount{font-size:13.5px;line-height:2.3;color:var(--ink-soft);margin:0}
-  .price-cell .amount strong{font-size:20px;font-weight:500;color:var(--ink);letter-spacing:.05em}
-  .price-cell.hl .label{color:var(--gold)}
-  .price-cell.hl .amount strong{font-size:25px}
-  .price-vs{
-    display:flex;align-items:center;justify-content:center;padding:0 14px;
-    font-family:var(--latin);font-style:italic;color:var(--gold);font-size:17px;
-  }
-  @media(max-width:760px){
-    .price-compare{grid-template-columns:1fr}
-    .price-cell:first-child{border-right:1px solid var(--line-dark)}
-    .price-vs{padding:12px}
-  }
-  .pricing .fine{
-    max-width:840px;margin:26px auto 0;font-family:var(--sans);font-size:10.5px;
-    letter-spacing:.06em;color:var(--ink-faint);line-height:2.1;text-align:center;padding:0 24px;
-  }
-  .pricing .demo-note{
-    max-width:840px;margin:30px auto 0;text-align:center;font-size:12.5px;color:var(--ink-soft);
-    border-top:1px solid var(--line-dark);padding:28px 24px 0;line-height:2.2;
-  }
-
   /* Reserve — hairline form */
   .reserve-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;max-width:1020px;margin:0 auto;padding:0 32px;align-items:start}
   @media(max-width:860px){.reserve-grid{grid-template-columns:1fr;gap:44px;padding:0 22px}}
@@ -626,36 +594,10 @@
     </div>
   </section>
 
-  <!-- PRICING (HP制作の料金比較 — 店舗メニュー価格ではありません) -->
-  <div class="pricing" id="pricing">
-    <div class="wrap">
-      <div class="sec-head" style="margin-bottom:52px">
-        <p class="en">06 — Website Plan</p>
-        <p class="jp-sub">制作費について</p>
-        <h2>このホームページの制作費について</h2>
-        <div class="rule"></div>
-        <p>このデモページと同じ形の店舗ホームページを、正式に制作する場合のご案内です。</p>
-      </div>
-      <div class="price-compare">
-        <div class="price-cell">
-          <p class="label">一般的な店舗ホームページ制作</p>
-          <p class="amount">制作費 <strong>10万〜30万円</strong>ほど<br>＋ 保守・運用 <strong>月5,000円〜3万円</strong>ほど<br>が一般的とされています</p>
-        </div>
-        <div class="price-vs">→</div>
-        <div class="price-cell hl">
-          <p class="label">M3S Works のプラン</p>
-          <p class="amount">制作費 <strong>0円</strong><br>月々 <strong>9,800円</strong> のみ</p>
-        </div>
-      </div>
-      <p class="fine">月額にはサーバー代と、公開後の軽微な更新・サポートが含まれます。まずはこのデモをご覧いただき、気に入っていただけたらご相談ください。</p>
-      <p class="demo-note">このデモ自体も無料で作成しました。写真や文章は、正式版ではお店のご希望に合わせて差し替え・追加できます。</p>
-    </div>
-  </div>
-
   <!-- RESERVE -->
   <section id="reserve">
     <div class="sec-head">
-      <p class="en">07 — Reserve</p>
+      <p class="en">06 — Reserve</p>
       <p class="jp-sub">ご予約</p>
       <h2>予約リクエスト</h2>
       <div class="rule"></div>
