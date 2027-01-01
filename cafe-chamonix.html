@@ -298,6 +298,53 @@
       .closed-note { margin-top: 28px; text-align: center; font-size: 14px; color: var(--ink-soft); }
       .closed-note a { color: var(--bordeaux); font-weight: 500; text-decoration: none; border-bottom: 1px solid var(--bordeaux); }
 
+      /* ---------- 料金のご案内 ---------- */
+      .plan-box {
+        border: 1px solid var(--line);
+        background: var(--surface);
+        padding: 48px 28px 44px;
+        text-align: center;
+      }
+      .plan-box .en {
+        display: block;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 13px; letter-spacing: 0.42em; text-indent: 0.42em;
+        color: var(--gold); margin-bottom: 12px;
+      }
+      .plan-box h2 { margin: 0 0 12px; font-family: "Shippori Mincho", serif; font-size: 24px; font-weight: 600; letter-spacing: 0.1em; line-height: 1.5; }
+      .plan-box .lead { margin: 0 auto 34px; color: var(--ink-soft); font-size: 14.5px; max-width: 520px; }
+      .plan-compare { text-align: left; max-width: 560px; margin: 0 auto; }
+      .plan-row { padding: 22px 4px; border-top: 1px solid var(--line); }
+      .plan-row:last-of-type { border-bottom: 1px solid var(--line); }
+      .plan-row .p-label {
+        font-family: "Shippori Mincho", serif;
+        font-weight: 600; font-size: 15px; letter-spacing: 0.08em;
+        margin-bottom: 10px;
+      }
+      .plan-row .p-label small {
+        display: block;
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 500; font-size: 11px; letter-spacing: 0.32em;
+        color: var(--gold); margin-bottom: 3px;
+      }
+      .plan-amounts { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: baseline; }
+      .plan-amounts .amt {
+        font-family: "Shippori Mincho", serif;
+        font-size: 15px; color: var(--ink-soft);
+      }
+      .plan-amounts .amt b {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 26px; font-weight: 600; letter-spacing: 0.03em;
+        color: var(--ink); margin: 0 2px;
+      }
+      .plan-row.is-m3s { background: var(--greige); margin: 0 -16px; padding: 24px 20px; border-top: none; border-bottom: none; }
+      .plan-row.is-m3s .amt b { color: var(--bordeaux); }
+      .plan-row.is-m3s .amt .zero { font-size: 34px; }
+      .plan-row.is-m3s .amt .monthly { font-size: 34px; }
+      .plan-note { margin: 26px auto 0; font-size: 13.5px; color: var(--ink-soft); max-width: 520px; }
+      .plan-note b { color: var(--ink); font-weight: 500; }
+      .plan-cta { margin-top: 30px; }
+
       /* ---------- Instagram導線 ---------- */
       .insta {
         border: 1px solid var(--line);
@@ -541,6 +588,37 @@
         </div>
 
         <p class="closed-note">定休日は<a href="https://www.instagram.com/cafe__chamonix" target="_blank" rel="noopener">Instagram</a>でご確認ください。季節メニューや最新のお知らせもこちらで発信しています。</p>
+      </section>
+
+      <!-- 料金のご案内 -->
+      <section id="plan">
+        <div class="plan-box">
+          <span class="en">PLAN</span>
+          <h2>このホームページは、<br />制作費無料で作りました</h2>
+          <p class="lead">通常、店舗のホームページ制作にはまとまった初期費用がかかることが多いものです。このデモは、その制作費をいただかずに作成しました。正式版も同じ考え方で、月々の運用費のみで始められます。</p>
+
+          <div class="plan-compare">
+            <div class="plan-row">
+              <div class="p-label"><small>GENERAL</small>一般的な店舗ホームページの場合</div>
+              <div class="plan-amounts">
+                <span class="amt">制作費 <b>10万〜30万円</b>ほど</span>
+                <span class="amt">保守・運用 <b>月5,000円〜3万円</b>ほど</span>
+              </div>
+            </div>
+            <div class="plan-row is-m3s">
+              <div class="p-label"><small>M3S WORKS</small>こちらのプランの場合</div>
+              <div class="plan-amounts">
+                <span class="amt">制作費 <b class="zero">0円</b></span>
+                <span class="amt">運用費 <b class="monthly">月額9,800円</b>のみ</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="plan-note">月額9,800円には、<b>サーバー代</b>と、公開後の<b>軽微な更新・サポートなどのアフターサービス</b>が含まれます。まずはお気軽にご相談ください。</p>
+          <div class="plan-cta">
+            <a class="btn btn-main" href="#contact">Instagramで相談する</a>
+          </div>
+        </div>
       </section>
 
       <!-- Instagram導線 -->
