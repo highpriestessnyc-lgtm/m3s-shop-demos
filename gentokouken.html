@@ -286,6 +286,54 @@
       .cta .insta { background: var(--navy); color: var(--kinari); }
       .cta svg { flex: none; }
 
+      /* ===== 制作のご案内 ===== */
+      .offer-box {
+        background: var(--card);
+        border: 2.5px solid var(--red);
+        border-radius: 14px;
+        padding: 28px 22px 24px;
+        text-align: center;
+      }
+      .offer-box .lead-line {
+        font-size: 17px; font-weight: 700; margin: 0 0 18px;
+      }
+      .offer-compare {
+        display: grid; gap: 12px;
+        grid-template-columns: 1fr;
+        margin: 0 0 20px;
+      }
+      @media (min-width: 640px) { .offer-compare { grid-template-columns: 1fr 1fr; } }
+      .offer-cell {
+        border-radius: 10px;
+        padding: 18px 14px;
+      }
+      .offer-cell.usual {
+        background: var(--kinari-2);
+        color: #3a332a;
+      }
+      .offer-cell.ours {
+        background: var(--navy);
+        color: var(--kinari);
+      }
+      @media (prefers-color-scheme: dark) { .offer-cell.usual { background: #26355a; color: var(--kinari); } }
+      .offer-cell .cap { font-size: 14.5px; font-weight: 800; margin: 0 0 6px; }
+      .offer-cell .price {
+        font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+        font-size: clamp(30px, 8vw, 40px);
+        font-weight: 900; line-height: 1.25; margin: 0;
+      }
+      .offer-cell.usual .price { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 3px; }
+      .offer-cell.ours .price { color: #fff; }
+      .offer-cell.ours .price .free { color: #ff8a80; }
+      .offer-cell .sub { font-size: 14px; margin: 6px 0 0; line-height: 1.6; }
+      .offer-box .monthly {
+        font-size: clamp(19px, 5.4vw, 24px);
+        font-weight: 900; margin: 0;
+      }
+      .offer-box .monthly .yen { color: var(--red-bright); font-size: 1.35em; }
+      @media (prefers-color-scheme: dark) { .offer-box .monthly .yen { color: #ff9d94; } }
+      .offer-box .note-line { font-size: 14.5px; color: var(--muted); margin: 10px 0 0; }
+
       footer {
         margin-top: 56px;
         background: var(--navy-deep);
@@ -461,6 +509,36 @@
         <p style="text-align:center; margin-top:16px; font-size:15px;">
           店舗の公式発信は Facebookページと Instagram（@gentokouken）です。
         </p>
+      </div>
+    </section>
+
+    <!-- ===== 制作のご案内 ===== -->
+    <section id="offer">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>このページの制作について</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="offer-box">
+          <p class="lead-line">
+            通常、店舗のホームページ制作には10万〜30万円ほどかかることが多いのですが、
+            このデモページは無料で作成しました。
+          </p>
+          <div class="offer-compare">
+            <div class="offer-cell usual">
+              <p class="cap">通常のホームページ制作</p>
+              <p class="price">10万〜30万円</p>
+              <p class="sub">制作費の相場。さらに保守・運用にも月5,000円〜3万円ほどかかるのが一般的です</p>
+            </div>
+            <div class="offer-cell ours">
+              <p class="cap">正式版のご案内</p>
+              <p class="price">制作費 <span class="free">0円</span></p>
+              <p class="sub">制作費はいただきません</p>
+            </div>
+          </div>
+          <p class="monthly">月々の運用費 <span class="yen">¥9,800</span> のみで始められます</p>
+          <p class="note-line">サーバー・公開後のアフターサービス（軽微な更新・サポート）込みの月額です。</p>
+        </div>
       </div>
     </section>
 
