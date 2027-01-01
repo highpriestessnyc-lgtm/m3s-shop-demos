@@ -8,19 +8,19 @@
     <title>村尾酒造 デモLP</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet" />
     <style>
       :root {
-        --ink: #0b0f1c;
-        --indigo: #111a30;
-        --indigo-2: #16223e;
-        --panel: #141e36;
-        --line: rgba(201, 164, 92, 0.35);
-        --gold: #c9a45c;
-        --gold-bright: #e6cf96;
-        --paper: #f0ead9;
-        --body: #d9d4c4;
-        --muted: #9aa3b8;
+        --ink: #070605;
+        --ink-2: #0d0b09;
+        --panel: #100e0b;
+        --line: rgba(198, 166, 100, 0.28);
+        --line-soft: rgba(198, 166, 100, 0.16);
+        --gold: #c6a664;
+        --gold-bright: #e8d5a4;
+        --paper: #f2ecdc;
+        --body: #cfc9b8;
+        --muted: #8f897a;
         --serif: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
         --sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
       }
@@ -31,39 +31,43 @@
         background: var(--ink);
         color: var(--body);
         font-family: var(--sans);
-        font-size: 17px;
-        line-height: 1.9;
+        font-weight: 300;
+        font-size: 16px;
+        line-height: 2.1;
+        letter-spacing: 0.04em;
         padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
       }
       img { display: block; max-width: 100%; }
       a { color: var(--gold-bright); }
+      ::selection { background: rgba(198, 166, 100, 0.35); color: var(--paper); }
 
       /* ---------- デモ告知バナー ---------- */
       .demo-banner {
-        background: var(--gold);
-        color: #171106;
+        background: var(--ink-2);
+        color: var(--gold-bright);
         text-align: center;
-        padding: 12px 16px;
-        font-weight: 700;
-        font-size: 15px;
-        line-height: 1.6;
-        letter-spacing: 0.02em;
+        padding: 13px 18px;
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 1.7;
+        letter-spacing: 0.14em;
+        border-bottom: 1px solid var(--line);
       }
-      .demo-banner strong { font-size: 16px; }
+      .demo-banner strong { font-size: 14px; font-weight: 500; color: var(--paper); }
 
       /* ---------- ヘッダー ---------- */
       header.site-head {
         position: sticky;
         top: 0;
         z-index: 20;
-        background: rgba(11, 15, 28, 0.92);
-        backdrop-filter: blur(8px);
-        border-bottom: 1px solid var(--line);
+        background: rgba(7, 6, 5, 0.88);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line-soft);
       }
       .head-inner {
-        max-width: 1080px;
+        max-width: 1120px;
         margin: 0 auto;
-        padding: 10px 20px;
+        padding: 14px 24px;
         display: flex;
         align-items: center;
         justify-content: space-between;
@@ -71,37 +75,39 @@
       }
       .brand {
         font-family: var(--serif);
-        font-weight: 900;
-        font-size: 22px;
-        letter-spacing: 0.35em;
+        font-weight: 500;
+        font-size: 21px;
+        letter-spacing: 0.45em;
         color: var(--paper);
         white-space: nowrap;
       }
       .brand small {
         display: block;
         font-family: var(--sans);
-        font-weight: 500;
-        font-size: 10px;
-        letter-spacing: 0.28em;
+        font-weight: 400;
+        font-size: 9px;
+        letter-spacing: 0.42em;
         color: var(--gold);
+        margin-top: 2px;
       }
       nav.main-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; }
       nav.main-nav a {
         display: inline-flex;
         align-items: center;
         min-height: 40px;
-        padding: 4px 10px;
+        padding: 4px 12px;
         color: var(--body);
         text-decoration: none;
-        font-size: 14px;
-        letter-spacing: 0.08em;
+        font-size: 13px;
+        letter-spacing: 0.18em;
+        transition: color 0.3s ease;
       }
       nav.main-nav a:hover { color: var(--gold-bright); }
 
       /* ---------- ヒーロー ---------- */
       .hero {
         position: relative;
-        min-height: 88svh;
+        min-height: 96svh;
         display: flex;
         align-items: flex-end;
         overflow: hidden;
@@ -112,304 +118,312 @@
         width: 100%;
         height: 100%;
         object-fit: cover;
+        filter: brightness(0.72) contrast(1.08) saturate(0.78) sepia(0.12);
       }
       .hero::after {
         content: "";
         position: absolute;
         inset: 0;
-        background: linear-gradient(to top, rgba(11,15,28,0.96) 8%, rgba(11,15,28,0.45) 45%, rgba(11,15,28,0.25) 100%);
+        background: linear-gradient(to top, rgba(7,6,5,0.98) 4%, rgba(7,6,5,0.62) 42%, rgba(7,6,5,0.28) 72%, rgba(7,6,5,0.35) 100%);
       }
       .hero-inner {
         position: relative;
         z-index: 2;
         width: 100%;
-        max-width: 1080px;
+        max-width: 1120px;
         margin: 0 auto;
-        padding: 120px 20px 56px;
+        padding: 160px 24px 84px;
       }
       .hero .place {
         color: var(--gold-bright);
-        font-size: 15px;
-        letter-spacing: 0.3em;
-        margin: 0 0 14px;
+        font-size: 13px;
+        letter-spacing: 0.55em;
+        margin: 0 0 26px;
       }
       .hero h1 {
         font-family: var(--serif);
-        font-weight: 900;
-        font-size: clamp(56px, 14vw, 110px);
-        line-height: 1.15;
-        letter-spacing: 0.18em;
+        font-weight: 500;
+        font-size: clamp(58px, 13.5vw, 118px);
+        line-height: 1.2;
+        letter-spacing: 0.24em;
         color: var(--paper);
-        margin: 0 0 18px;
-        text-shadow: 0 4px 30px rgba(0,0,0,0.6);
+        margin: 0 0 30px;
+        text-shadow: 0 6px 40px rgba(0,0,0,0.75);
       }
       .hero .tagline {
         font-family: var(--serif);
-        font-size: clamp(21px, 5.4vw, 32px);
-        font-weight: 700;
+        font-size: clamp(20px, 5vw, 30px);
+        font-weight: 500;
         color: var(--paper);
-        letter-spacing: 0.12em;
-        margin: 0 0 16px;
+        letter-spacing: 0.22em;
+        margin: 0 0 22px;
       }
       .hero .sub {
-        max-width: 560px;
-        font-size: 16px;
+        max-width: 520px;
+        font-size: 15px;
+        line-height: 2.2;
         color: var(--body);
         margin: 0;
       }
       .hero .since {
         display: inline-block;
-        margin-top: 26px;
-        border: 1px solid var(--gold);
+        margin-top: 40px;
+        border-top: 1px solid var(--gold);
+        border-bottom: 1px solid var(--gold);
         color: var(--gold-bright);
-        padding: 8px 18px;
+        padding: 10px 6px;
         font-family: var(--serif);
-        letter-spacing: 0.25em;
-        font-size: 15px;
-        background: rgba(11,15,28,0.55);
+        letter-spacing: 0.35em;
+        font-size: 14px;
       }
       .img-caption {
         position: absolute;
-        right: 14px;
-        bottom: 12px;
+        right: 16px;
+        bottom: 14px;
         z-index: 3;
-        font-size: 11px;
-        letter-spacing: 0.15em;
-        color: rgba(240,234,217,0.75);
-        background: rgba(11,15,28,0.55);
-        padding: 3px 10px;
-        border-radius: 2px;
+        font-size: 10px;
+        letter-spacing: 0.3em;
+        color: rgba(242,236,220,0.6);
       }
       figure { margin: 0; position: relative; }
       figure .img-caption { position: absolute; }
 
       /* ---------- 共通セクション ---------- */
-      section { padding: 76px 20px; }
-      .wrap { max-width: 1080px; margin: 0 auto; }
-      .sec-head { margin-bottom: 40px; }
+      section { padding: 110px 24px; }
+      .wrap { max-width: 1120px; margin: 0 auto; }
+      .sec-head { margin-bottom: 64px; }
       .sec-head .en {
         color: var(--gold);
-        font-size: 12px;
-        letter-spacing: 0.4em;
-        margin: 0 0 8px;
-        font-weight: 500;
+        font-size: 11px;
+        letter-spacing: 0.6em;
+        margin: 0 0 16px;
+        font-weight: 400;
       }
       .sec-head h2 {
         font-family: var(--serif);
-        font-weight: 900;
-        font-size: clamp(30px, 7vw, 42px);
+        font-weight: 500;
+        font-size: clamp(28px, 6.4vw, 44px);
         color: var(--paper);
-        letter-spacing: 0.12em;
+        letter-spacing: 0.16em;
         margin: 0;
-        line-height: 1.4;
+        line-height: 1.5;
       }
       .sec-head h2::after {
         content: "";
         display: block;
-        width: 56px;
-        height: 2px;
+        width: 72px;
+        height: 1px;
         background: var(--gold);
-        margin-top: 18px;
+        margin-top: 28px;
       }
-      p.lead { font-size: 18px; }
-      .alt { background: var(--indigo); }
+      p.lead { font-size: 17px; line-height: 2.2; color: var(--paper); font-weight: 400; }
+      .alt { background: var(--ink-2); }
 
       /* 蔵の紹介 */
-      .intro-grid { display: grid; gap: 36px; }
-      .intro-grid figure img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+      .intro-grid { display: grid; gap: 48px; }
+      .intro-grid p { margin: 0 0 1.6em; }
+      .intro-grid figure img {
+        width: 100%; height: 100%; object-fit: cover;
+        filter: brightness(0.85) contrast(1.06) saturate(0.8) sepia(0.1);
+      }
       .facts {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
-        border-top: 1px solid var(--line);
-        border-left: 1px solid var(--line);
-        margin-top: 44px;
+        border-top: 1px solid var(--line-soft);
+        margin-top: 72px;
       }
       .facts div {
-        border-right: 1px solid var(--line);
-        border-bottom: 1px solid var(--line);
-        padding: 20px 18px;
+        border-bottom: 1px solid var(--line-soft);
+        padding: 26px 8px 26px 0;
       }
       .facts dt {
         color: var(--gold);
-        font-size: 13px;
-        letter-spacing: 0.25em;
-        margin-bottom: 6px;
+        font-size: 11px;
+        letter-spacing: 0.4em;
+        margin-bottom: 10px;
       }
       .facts dd {
         margin: 0;
         font-family: var(--serif);
-        font-size: 20px;
-        font-weight: 700;
+        font-size: 19px;
+        font-weight: 500;
         color: var(--paper);
-        line-height: 1.5;
+        line-height: 1.6;
+        letter-spacing: 0.06em;
       }
-      .facts dd small { font-size: 14px; font-family: var(--sans); font-weight: 400; color: var(--muted); }
+      .facts dd small { font-size: 13px; font-family: var(--sans); font-weight: 300; color: var(--muted); }
 
       /* 製法 */
-      .steps { display: grid; gap: 20px; margin-top: 8px; }
+      .steps { display: grid; gap: 0; margin-top: 8px; }
       .step {
-        background: var(--panel);
-        border: 1px solid rgba(201,164,92,0.22);
-        border-radius: 4px;
-        padding: 26px 24px;
+        border-top: 1px solid var(--line-soft);
+        padding: 40px 4px 44px;
       }
+      .step:last-child { border-bottom: 1px solid var(--line-soft); }
       .step .num {
         font-family: var(--serif);
         color: var(--gold);
-        font-size: 15px;
-        letter-spacing: 0.3em;
-        margin: 0 0 6px;
+        font-size: 13px;
+        letter-spacing: 0.5em;
+        margin: 0 0 14px;
       }
       .step h3 {
         font-family: var(--serif);
-        font-size: 23px;
-        font-weight: 700;
+        font-size: 24px;
+        font-weight: 500;
         color: var(--paper);
-        margin: 0 0 10px;
-        letter-spacing: 0.08em;
+        margin: 0 0 14px;
+        letter-spacing: 0.14em;
       }
-      .step p { margin: 0; font-size: 16px; }
-      .method-figure { margin-top: 36px; }
-      .method-figure img { width: 100%; border-radius: 4px; }
+      .step p { margin: 0; font-size: 15px; }
+      .method-figure { margin-top: 64px; }
+      .method-figure img {
+        width: 100%;
+        filter: brightness(0.85) contrast(1.06) saturate(0.8) sepia(0.1);
+      }
 
       /* 商品 */
-      .products { display: grid; gap: 28px; }
+      .products { display: grid; gap: 0; }
       .product {
-        background: var(--panel);
-        border: 1px solid rgba(201,164,92,0.28);
-        border-radius: 4px;
-        padding: 32px 26px;
+        border-top: 1px solid var(--line);
+        padding: 56px 4px 64px;
       }
+      .product:last-child { border-bottom: 1px solid var(--line); }
       .product .kind {
         color: var(--gold);
-        font-size: 13px;
-        letter-spacing: 0.3em;
-        margin: 0 0 8px;
+        font-size: 12px;
+        letter-spacing: 0.4em;
+        margin: 0 0 18px;
       }
       .product h3 {
         font-family: var(--serif);
-        font-weight: 900;
-        font-size: clamp(32px, 8vw, 44px);
+        font-weight: 500;
+        font-size: clamp(40px, 9vw, 58px);
         color: var(--paper);
-        letter-spacing: 0.2em;
-        margin: 0 0 14px;
+        letter-spacing: 0.28em;
+        margin: 0 0 24px;
         line-height: 1.3;
       }
-      .product p { font-size: 16px; }
-      .spec-table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 16px; }
+      .product p { font-size: 15px; max-width: 640px; }
+      .spec-table { width: 100%; border-collapse: collapse; margin-top: 32px; font-size: 15px; }
       .spec-table th, .spec-table td {
         text-align: left;
-        padding: 12px 6px;
-        border-bottom: 1px solid rgba(201,164,92,0.2);
+        padding: 16px 6px;
+        border-bottom: 1px solid var(--line-soft);
         vertical-align: top;
       }
-      .spec-table th { color: var(--muted); font-weight: 500; width: 34%; letter-spacing: 0.06em; }
-      .spec-table td { color: var(--paper); }
-      .price { font-family: var(--serif); font-size: 22px; font-weight: 700; color: var(--gold-bright); }
-      .note { font-size: 13px; color: var(--muted); line-height: 1.7; }
+      .spec-table th { color: var(--muted); font-weight: 400; width: 34%; letter-spacing: 0.14em; }
+      .spec-table td { color: var(--paper); letter-spacing: 0.05em; }
+      .price { font-family: var(--serif); font-size: 23px; font-weight: 500; color: var(--gold-bright); letter-spacing: 0.08em; }
+      .note { font-size: 12.5px; color: var(--muted); line-height: 1.9; }
 
       /* 購入方法 */
-      .routes { display: grid; gap: 20px; }
+      .routes { display: grid; gap: 0; }
       .route {
-        border: 1px solid rgba(201,164,92,0.28);
-        border-radius: 4px;
-        padding: 26px 24px;
-        background: rgba(20,30,54,0.55);
+        border-top: 1px solid var(--line-soft);
+        padding: 36px 4px 40px;
       }
+      .route:last-child { border-bottom: 1px solid var(--line-soft); }
       .route h3 {
         font-family: var(--serif);
         font-size: 21px;
+        font-weight: 500;
         color: var(--paper);
-        margin: 0 0 8px;
-        letter-spacing: 0.08em;
+        margin: 0 0 12px;
+        letter-spacing: 0.14em;
       }
-      .route p { margin: 0; font-size: 16px; }
+      .route p { margin: 0; font-size: 15px; }
 
       /* アクセス・問い合わせ */
       .access-box {
-        border: 1px solid rgba(201,164,92,0.28);
-        border-radius: 4px;
-        padding: 30px 26px;
-        background: var(--panel);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 48px 4px;
       }
       .access-box .addr {
         font-family: var(--serif);
-        font-size: clamp(22px, 6vw, 30px);
-        font-weight: 700;
+        font-size: clamp(22px, 6vw, 32px);
+        font-weight: 500;
         color: var(--paper);
-        letter-spacing: 0.1em;
-        margin: 0 0 10px;
-        line-height: 1.6;
+        letter-spacing: 0.14em;
+        margin: 0 0 14px;
+        line-height: 1.7;
       }
       .placeholder {
-        border: 1px dashed rgba(201,164,92,0.55);
-        border-radius: 4px;
-        padding: 28px 24px;
+        border: 1px solid var(--line-soft);
+        padding: 48px 28px;
         text-align: center;
-        background: rgba(201,164,92,0.05);
       }
       .placeholder .ph-title {
         font-family: var(--serif);
         font-size: 20px;
+        font-weight: 500;
         color: var(--gold-bright);
-        margin: 0 0 8px;
-        letter-spacing: 0.1em;
+        margin: 0 0 12px;
+        letter-spacing: 0.16em;
       }
-      .placeholder p { margin: 0; font-size: 15px; color: var(--muted); }
+      .placeholder p { margin: 0; font-size: 14px; color: var(--muted); }
 
       /* 年齢注意 */
       .age-notice {
-        border: 1px solid rgba(230, 120, 100, 0.55);
-        background: rgba(120, 30, 20, 0.22);
-        border-radius: 4px;
-        padding: 18px 20px;
+        border-top: 1px solid rgba(198, 60, 40, 0.6);
+        border-bottom: 1px solid rgba(198, 60, 40, 0.6);
+        padding: 22px 20px;
         text-align: center;
-        font-weight: 700;
-        color: #f3c1b4;
-        font-size: 16px;
-        letter-spacing: 0.05em;
+        font-weight: 500;
+        color: #e8a294;
+        font-size: 14px;
+        letter-spacing: 0.12em;
+        line-height: 2;
       }
 
       /* フッター */
       footer {
-        border-top: 1px solid var(--line);
-        padding: 48px 20px 40px;
-        background: #080b14;
+        border-top: 1px solid var(--line-soft);
+        padding: 72px 24px 56px;
+        background: #040302;
       }
       footer .f-brand {
         font-family: var(--serif);
-        font-weight: 900;
-        font-size: 26px;
-        letter-spacing: 0.35em;
+        font-weight: 500;
+        font-size: 28px;
+        letter-spacing: 0.5em;
         color: var(--paper);
         text-align: center;
-        margin: 0 0 6px;
+        margin: 0 0 10px;
       }
-      footer .f-sub { text-align: center; color: var(--muted); font-size: 14px; margin: 0 0 26px; }
+      footer .f-sub { text-align: center; color: var(--muted); font-size: 13px; letter-spacing: 0.12em; margin: 0 0 40px; }
       footer .demo-again {
         max-width: 720px;
-        margin: 0 auto 22px;
-        border: 1px solid var(--gold);
+        margin: 0 auto 28px;
+        border-top: 1px solid var(--gold);
+        border-bottom: 1px solid var(--gold);
         color: var(--gold-bright);
-        padding: 14px 18px;
+        padding: 16px 18px;
         text-align: center;
-        font-size: 15px;
-        font-weight: 700;
-        line-height: 1.7;
+        font-size: 14px;
+        font-weight: 500;
+        letter-spacing: 0.1em;
+        line-height: 1.9;
       }
-      footer .fine { text-align: center; color: var(--muted); font-size: 13px; margin: 0; }
+      footer .fine { text-align: center; color: var(--muted); font-size: 12px; line-height: 2; margin: 0; }
 
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
       }
 
       @media (min-width: 760px) {
-        .intro-grid { grid-template-columns: 1fr 1fr; align-items: stretch; }
-        .steps { grid-template-columns: 1fr 1fr; }
-        .products { grid-template-columns: 1fr 1fr; }
-        .routes { grid-template-columns: 1fr 1fr; }
+        .intro-grid { grid-template-columns: 1fr 1fr; align-items: stretch; gap: 64px; }
+        .steps { grid-template-columns: 1fr 1fr; column-gap: 64px; }
+        .step:nth-child(2) { border-top: 1px solid var(--line-soft); }
+        .step:nth-child(3), .step:nth-child(4) { border-bottom: 1px solid var(--line-soft); }
+        .step:last-child { border-bottom: 1px solid var(--line-soft); }
+        .routes { grid-template-columns: 1fr 1fr; column-gap: 64px; }
+        .route:last-child { border-bottom: 1px solid var(--line-soft); }
+        .route { border-bottom: 1px solid var(--line-soft); }
         .facts { grid-template-columns: repeat(4, 1fr); }
-        section { padding: 96px 20px; }
+        section { padding: 150px 24px; }
+        .hero-inner { padding-bottom: 110px; }
       }
     </style>
   </head>
