@@ -74,7 +74,7 @@
         width: 100%;
         max-width: 720px;
         margin: 0 auto;
-        padding: 4.5rem 1.25rem 2.5rem;
+        padding: 4.5rem 1.25rem calc(2.5rem + 84px);
         text-align: center;
       }
       .hero .place {
@@ -243,6 +243,62 @@
         color: var(--flame);
         font-weight: 700;
         min-height: 44px;
+      }
+
+      /* ---------- 料金のご案内 ---------- */
+      .plan-compare {
+        display: grid;
+        gap: 1rem;
+        margin-top: 0.5rem;
+      }
+      @media (min-width: 640px) {
+        .plan-compare { grid-template-columns: 1fr 1fr; }
+      }
+      .plan-box {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 1.4rem 1.3rem;
+        background: rgba(0,0,0,0.25);
+      }
+      .plan-box h3 {
+        font-family: "Shippori Mincho", serif;
+        font-size: 1.15rem;
+        margin: 0 0 1rem;
+        font-weight: 700;
+        color: var(--paper-dim);
+        text-align: center;
+      }
+      .plan-box dl { margin: 0; }
+      .plan-box .row {
+        display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+        padding: 0.55rem 0;
+        border-bottom: 1px dashed var(--line);
+      }
+      .plan-box .row:last-child { border-bottom: none; }
+      .plan-box dt { font-size: 0.95rem; color: var(--paper-dim); }
+      .plan-box dd { margin: 0; font-weight: 700; font-size: 1.05rem; white-space: nowrap; }
+      .plan-box.ours {
+        border: 1.5px solid var(--flame);
+        background: var(--char-3);
+      }
+      .plan-box.ours h3 { color: var(--flame); }
+      .plan-box.ours .free {
+        font-family: "Shippori Mincho", serif;
+        font-size: 1.9rem;
+        color: var(--flame);
+        line-height: 1.2;
+      }
+      .plan-box.ours .monthly {
+        font-family: "Shippori Mincho", serif;
+        font-size: 1.6rem;
+        color: var(--paper);
+      }
+      .plan-box.ours .monthly small { font-size: 0.85rem; color: var(--paper-dim); }
+      .plan-note {
+        margin-top: 1.2rem;
+        font-size: 0.92rem;
+        color: var(--paper-dim);
+        text-align: center;
       }
 
       /* ---------- 予約セクション ---------- */
@@ -453,6 +509,48 @@
             <td>Instagram DM（@yakitori_kagoshima）／ 電話 080-3958-1613</td>
           </tr>
         </table>
+      </div>
+    </section>
+
+    <!-- 料金のご案内 -->
+    <section>
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="en">PRICE</span>
+          <h2>ホームページの料金について</h2>
+        </div>
+        <p class="lead" style="text-align:center;">
+          一般的に、店舗のホームページ制作には10万〜30万円ほどの制作費がかかり、公開後の保守・運用にも月5,000円〜3万円ほどが目安とされています。このプランでは、制作費はいただきません。月々の運用費だけで始められます。
+        </p>
+        <div class="plan-compare">
+          <div class="plan-box">
+            <h3>一般的な制作の場合</h3>
+            <dl>
+              <div class="row">
+                <dt>制作費</dt>
+                <dd>10万〜30万円ほど</dd>
+              </div>
+              <div class="row">
+                <dt>保守・運用</dt>
+                <dd>月5,000円〜3万円ほど</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="plan-box ours">
+            <h3>このプラン（M3S Works）</h3>
+            <dl>
+              <div class="row">
+                <dt>制作費</dt>
+                <dd class="free">0円</dd>
+              </div>
+              <div class="row">
+                <dt>月額運用費</dt>
+                <dd class="monthly">¥9,800<small>／月</small></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+        <p class="plan-note">月額運用費には、サーバー代と、公開後の軽微な更新・サポートなどのアフターサービスが含まれます。</p>
       </div>
     </section>
 
