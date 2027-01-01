@@ -266,6 +266,31 @@
       .info dd small { display: block; color: var(--ink-soft); font-size: 13.5px; margin-top: 2px; line-height: 1.65; }
       .tel-link { color: var(--accent); font-weight: 900; text-decoration: none; border-bottom: 2px solid var(--accent); }
 
+      /* ---------- offer (for the shop owner) ---------- */
+      .offer {
+        background: var(--card);
+        border: 2px solid var(--accent);
+        border-radius: 20px;
+        padding: 26px 22px 22px;
+        box-shadow: var(--shadow);
+      }
+      .offer .offer-lead { margin-bottom: 18px; }
+      .offer-rows { display: grid; gap: 12px; }
+      .offer-row {
+        display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
+        background: var(--bg-soft);
+        border-radius: 14px;
+        padding: 14px 16px;
+      }
+      .offer-row .k { font-weight: 900; font-size: 16px; line-height: 1.5; }
+      .offer-row .k small { display: block; font-weight: 500; font-size: 13px; color: var(--ink-soft); line-height: 1.6; }
+      .offer-row .v { font-weight: 900; white-space: nowrap; text-align: right; }
+      .offer-row .v .yen { font-size: clamp(26px, 7vw, 34px); line-height: 1.2; }
+      .offer-row .v .per { display: block; font-size: 13px; font-weight: 700; color: var(--ink-soft); }
+      .offer-row.free .v .yen { color: var(--accent); }
+      .offer-row .v .was { display: block; font-size: 14px; font-weight: 700; color: var(--ink-soft); text-decoration: line-through; }
+      .offer .offer-note { font-size: 13.5px; color: var(--ink-soft); margin: 16px 0 0; line-height: 1.75; }
+
       /* ---------- CTA ---------- */
       .cta { padding: 44px 0 10px; text-align: center; }
       .cta h2 { font-size: 24px; font-weight: 900; margin: 0 0 8px; }
@@ -486,6 +511,30 @@
               <dd>なし</dd>
             </div>
           </dl>
+        </div>
+      </section>
+
+      <!-- ===== Offer (for the shop owner) ===== -->
+      <section id="offer">
+        <div class="sec-head">
+          <span class="en">FOR THE SHOP</span>
+          <h2>このホームページ、<br />制作費は無料です</h2>
+        </div>
+        <div class="offer">
+          <p class="offer-lead">
+            通常、店舗のホームページ制作には<strong>10万〜30万円</strong>ほどかかることが多く、保守・運用にも月5,000円〜3万円ほどが一般的です。このデモは無料で作成しました。正式版も制作費はいただかず、月々の運用費のみで始められます。
+          </p>
+          <div class="offer-rows">
+            <div class="offer-row free">
+              <span class="k">制作費<small>このデモも、正式版も</small></span>
+              <span class="v"><span class="was">通常 ¥100,000〜¥300,000</span><span class="yen">¥0</span></span>
+            </div>
+            <div class="offer-row">
+              <span class="k">月々の運用費<small>サーバー代＋公開後の軽微な更新・サポートのアフターサービス込み</small></span>
+              <span class="v"><span class="was">一般的に 月¥5,000〜¥30,000</span><span class="yen">¥9,800</span><span class="per">／月</span></span>
+            </div>
+          </div>
+          <p class="offer-note">初期費用はかかりません。ご興味があれば、InstagramのDMでお気軽にご連絡ください。（制作・運用：M3S Works）</p>
         </div>
       </section>
 
