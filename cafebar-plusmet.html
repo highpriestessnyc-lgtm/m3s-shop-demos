@@ -11,15 +11,26 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Shippori+Mincho+B1:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+  /* Gray + deep green version — medium greige ground, clearly gray
+     against the white photographs and white interior. Charcoal ink,
+     deep British green (Ralph Lauren-like) as the accent and for
+     the closing sections. Photographs keep their own brightness:
+     no overlay, veil or filter anywhere. */
   :root{
-    --paper:#fbfaf6;
-    --paper-2:#f3f0e8;
-    --ink:#23221d;
-    --ink-soft:#6e6a5f;
-    --ink-faint:#a49e8f;
-    --line:#e4dfd2;
-    --line-dark:#cfc8b6;
-    --gold:#a08c5b;
+    --paper:#c7c7bf;
+    --paper-2:#b7b7af;
+    --paper-light:#d6d6cf;
+    --ink:#232327;
+    --ink-soft:#4c4c50;
+    --ink-faint:#5d5d61;
+    --line:#a6a69e;
+    --line-dark:#8f8f87;
+    --gold:#1e3a2a;
+    --green:#1e3a2a;
+    --green-2:#26503a;
+    --green-deep:#172e21;
+    --cream:#f1efe6;
+    --cream-soft:#c9cec4;
     --serif:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
     --latin:"Cormorant Garamond","Shippori Mincho B1",serif;
     --sans:-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
@@ -37,7 +48,7 @@
   a{color:inherit}
   button,[role="button"],select,input,textarea{font-family:inherit}
   button,select,input:not([type="checkbox"]){min-height:44px}
-  ::selection{background:#e9e2cf}
+  ::selection{background:#9db4a4}
 
   .demo-bar{
     text-align:center;font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;
@@ -126,7 +137,7 @@
   }
   .hero-scroll{
     position:absolute;left:50%;bottom:0;transform:translateX(-50%);z-index:4;
-    width:1px;height:56px;background:rgba(35,34,29,.35);
+    width:1px;height:56px;background:rgba(42,42,45,.32);
   }
   /* Phones: one line only, sized to the viewport width, and placed in
      the same bright mid-height band as on desktop (the pale tabletop
@@ -271,7 +282,7 @@
   .field textarea{min-height:88px;resize:vertical}
   .field-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
   @media(max-width:520px){.field-row{grid-template-columns:1fr}}
-  .output-box{border:1px solid var(--line);background:#fff;padding:34px 30px}
+  .output-box{border:1px solid var(--line-dark);background:var(--paper-light);padding:34px 30px}
   .output-box h3{margin:0 0 8px;font-weight:500;font-size:15px;letter-spacing:.16em}
   .output-box .hint{font-family:var(--sans);font-size:10.5px;letter-spacing:.05em;color:var(--ink-soft);line-height:2.1;margin:0 0 18px}
   #dmText{
@@ -296,28 +307,28 @@
     font-family:var(--sans);font-size:11px;letter-spacing:.22em;
     border:1px solid var(--ink);background:transparent;color:var(--ink);transition:.25s;
   }
-  .btn.solid{background:var(--ink);color:#fff}
+  .btn.solid{background:var(--green);color:var(--cream);border-color:var(--green)}
   .btn:hover{opacity:.65}
   .btn.solid:hover{opacity:.82}
 
   footer{
-    margin-top:170px;border-top:1px solid var(--line);background:var(--paper-2);
+    margin-top:170px;border-top:1px solid var(--green-deep);background:var(--green-deep);color:var(--cream);
     padding:80px 0 120px;
   }
-  .foot-brand{font-family:var(--latin);font-weight:300;font-size:34px;letter-spacing:.08em;text-align:center;margin:0}
-  .foot-sub{text-align:center;font-size:10.5px;letter-spacing:.34em;color:var(--ink-soft);margin:12px 0 0}
+  .foot-brand{font-family:var(--latin);font-weight:300;font-size:34px;letter-spacing:.08em;text-align:center;margin:0;color:var(--cream)}
+  .foot-sub{text-align:center;font-size:10.5px;letter-spacing:.34em;color:var(--cream-soft);margin:12px 0 0}
   .foot-nav{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin:30px 0 0}
-  .foot-nav a{font-family:var(--sans);font-size:10px;letter-spacing:.22em;color:var(--ink-soft);text-decoration:none;padding:8px 2px;min-height:36px;display:inline-flex;align-items:center}
-  .foot-nav a:hover{color:var(--ink)}
+  .foot-nav a{font-family:var(--sans);font-size:10px;letter-spacing:.22em;color:var(--cream-soft);text-decoration:none;padding:8px 2px;min-height:36px;display:inline-flex;align-items:center}
+  .foot-nav a:hover{color:var(--cream)}
   .credits{
     max-width:760px;margin:36px auto 0;font-family:var(--sans);font-size:10px;
-    letter-spacing:.04em;color:var(--ink-faint);line-height:2.2;text-align:center;padding:0 24px;
+    letter-spacing:.04em;color:#9db09f;line-height:2.2;text-align:center;padding:0 24px;
   }
   .credits a{text-decoration:underline;text-underline-offset:3px}
 
   .mobile-cta{
     display:none;position:fixed;left:0;right:0;bottom:0;z-index:30;
-    background:rgba(251,250,246,.97);backdrop-filter:blur(10px);
+    background:rgba(199,199,191,.97);backdrop-filter:blur(10px);
     border-top:1px solid var(--line);
     padding:10px 12px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
     gap:8px;
@@ -328,7 +339,7 @@
     font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;
     border:1px solid var(--line-dark);color:var(--ink);background:transparent;
   }
-  .mobile-cta a.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .mobile-cta a.primary{background:var(--green);color:var(--cream);border-color:var(--green)}
   @media(max-width:760px){ .mobile-cta{display:flex} body{padding-bottom:76px} }
 
   @media (prefers-reduced-motion: reduce){
